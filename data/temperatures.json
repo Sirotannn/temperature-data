@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 20:55:48",
-    "as_of": "2026-12-29 20:00",
+    "generated_at": "2026-12-30 20:55:11",
+    "as_of": "2026-12-30 20:00",
     "extra_as_of": "2026-12-15",
     "sources": [
       "有知有行 · 知行温度计 https://youzhiyouxing.cn/data",
@@ -13,7 +13,7 @@
     "t": 30,
     "zone": "中估",
     "trend": "温度不变",
-    "time": "2026-12-29 20:00",
+    "time": "2026-12-30 20:00",
     "probs": {
       "低估": {
         "prob": "40%",
@@ -30,9 +30,9 @@
     }
   },
   "bond": {
-    "t": 98,
-    "yield": "1.53%",
-    "date": "2026年12月29日"
+    "t": 97,
+    "yield": "1.56%",
+    "date": "2026年12月30日"
   },
   "indices": {
     "H11136.CSI": {
@@ -45,7 +45,7 @@
     },
     "000991.SH": {
       "name": "全指医药",
-      "t": 2,
+      "t": 3,
       "iir": "1.86%",
       "dy": "1.23%",
       "source": "youzhiyouxing",
@@ -53,7 +53,7 @@
     },
     "000932.SH": {
       "name": "800消费",
-      "t": 5,
+      "t": 6,
       "iir": "1.06%",
       "dy": "2.25%",
       "source": "youzhiyouxing",
@@ -67,6 +67,14 @@
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/000852.SH"
     },
+    "932000.CSI": {
+      "name": "中证2000",
+      "t": 7,
+      "iir": "--",
+      "dy": "--",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/932000.CSI"
+    },
     "399812.SZ": {
       "name": "中证养老",
       "t": 7,
@@ -74,14 +82,6 @@
       "dy": "1.74%",
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/399812.SZ"
-    },
-    "932000.CSI": {
-      "name": "中证2000",
-      "t": 8,
-      "iir": "--",
-      "dy": "--",
-      "source": "youzhiyouxing",
-      "url": "https://youzhiyouxing.cn/data/indices/932000.CSI"
     },
     "399006.SZ": {
       "name": "创业板指",
@@ -93,7 +93,7 @@
     },
     "000300.SH": {
       "name": "沪深300",
-      "t": 10,
+      "t": 11,
       "iir": "5.19%",
       "dy": "2.36%",
       "source": "youzhiyouxing",
@@ -101,7 +101,7 @@
     },
     "000922.CSI": {
       "name": "中证红利",
-      "t": 27,
+      "t": 29,
       "iir": "4.47%",
       "dy": "4.86%",
       "source": "youzhiyouxing",
@@ -115,21 +115,21 @@
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/000905.SH"
     },
-    "000016.SH": {
-      "name": "上证50",
-      "t": 47,
-      "iir": "5.02%",
-      "dy": "2.94%",
-      "source": "youzhiyouxing",
-      "url": "https://youzhiyouxing.cn/data/indices/000016.SH"
-    },
     "000993.SH": {
       "name": "全指信息",
-      "t": 47,
+      "t": 46,
       "iir": "7.37%",
       "dy": "0.66%",
       "source": "youzhiyouxing",
       "url": "https://youzhiyouxing.cn/data/indices/000993.SH"
+    },
+    "000016.SH": {
+      "name": "上证50",
+      "t": 53,
+      "iir": "5.02%",
+      "dy": "2.94%",
+      "source": "youzhiyouxing",
+      "url": "https://youzhiyouxing.cn/data/indices/000016.SH"
     },
     "000001": {
       "name": "上证指数",
